@@ -1,0 +1,10 @@
+.info-section {
+  padding: var(--spacing-xl);
+}
+
+.info-section__lead {
+  font-size: var(--typography-body-lg-font-size);
+  line-height: var(--typography-body-lg-line-height);
+  color: var(--color-text-default-secondary);
+  max-width: var(--layout-reading-measure-md);
+}

@@ -1,0 +1,2889 @@
+{
+  "Background": {
+    "Body": {
+      "Color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9916611909866333,
+            0.989577054977417
+          ],
+          "alpha": 1,
+          "hex": "#FFFDFC"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:19334",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b602c5a5057943be80755fbb090c86f81cea048d/-1:-1",
+            "targetVariableName": "Gray/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Default": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9916611909866333,
+            0.989577054977417
+          ],
+          "alpha": 1,
+          "hex": "#FFFDFC"
+        },
+        "$description": "Bg/Default/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15731",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b602c5a5057943be80755fbb090c86f81cea048d/-1:-1",
+            "targetVariableName": "Gray/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Default Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9036303162574768,
+            0.871506929397583
+          ],
+          "alpha": 1,
+          "hex": "#FFE6DE"
+        },
+        "$description": "Bg/Default/Default Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15734",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dd3377c633ab145aacbcf87b82c6bfbb2305dd37/-1:-1",
+            "targetVariableName": "Orange/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9803654551506042,
+            0.9738206267356873
+          ],
+          "alpha": 1,
+          "hex": "#FFFAF8"
+        },
+        "$description": "Bg/Default/Secondary",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15732",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c08158ff8f2fd55eba471ad300ac36cd390352a7/-1:-1",
+            "targetVariableName": "Stone/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9771071076393127,
+            0.8106321692466736,
+            0.7623006105422974
+          ],
+          "alpha": 1,
+          "hex": "#F9CFC2"
+        },
+        "$description": "Bg/Default/Secondary Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15816",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-secondary-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d66df89bd29b0511ec6d3344760dc288322e3203/-1:-1",
+            "targetVariableName": "Orange/300",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9411764740943909,
+            0.9215686321258545
+          ],
+          "alpha": 1,
+          "hex": "#FFF0EB"
+        },
+        "$description": "Bg/Default/Secondary",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20496",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d3bfa92b4e2e45577be921801cffea62854e6693/-1:-1",
+            "targetVariableName": "Orange/100 (VID)",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9036303162574768,
+            0.871506929397583
+          ],
+          "alpha": 1,
+          "hex": "#FFE6DE"
+        },
+        "$description": "Bg/Default/Secondary Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20497",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-secondary-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dd3377c633ab145aacbcf87b82c6bfbb2305dd37/-1:-1",
+            "targetVariableName": "Orange/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Brand": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9725490212440491,
+            0.34117648005485535,
+            0.16470588743686676
+          ],
+          "alpha": 1,
+          "hex": "#F8572A"
+        },
+        "$description": "Bg/Default/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20498",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1883924ca9989bf2c2625569623d8647cf4d4d32/-1:-1",
+            "targetVariableName": "Orange/500 (VID) (A)",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Default Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.686274528503418,
+            0.16470588743686676,
+            0.027450980618596077
+          ],
+          "alpha": 1,
+          "hex": "#AF2A07"
+        },
+        "$description": "Bg/Default/Default Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20499",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:86cd11bb9bbeaf7ecd7bbf3b220c6ca0a60c8b38/-1:-1",
+            "targetVariableName": "Orange/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Positive": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3834567666053772,
+            0.5392127633094788,
+            0.18139493465423584
+          ],
+          "alpha": 1,
+          "hex": "#62892E"
+        },
+        "$description": "Bg/Positive/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15738",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-positive-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b1b225cc9aa2852a354980825202b3501c46d6ea/-1:-1",
+            "targetVariableName": "Green/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2628437578678131,
+            0.3949819803237915,
+            0.08540090918540955
+          ],
+          "alpha": 1,
+          "hex": "#436516"
+        },
+        "$description": "Bg/Positive/Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15740",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-positive-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:2eff8dbb8284d80a0ca6a474394f773d4189e483/-1:-1",
+            "targetVariableName": "Green/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9679967761039734,
+            0.991455078125,
+            0.929768443107605
+          ],
+          "alpha": 1,
+          "hex": "#F7FDED"
+        },
+        "$description": "Bg/Positive/Secondary",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15739",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-positive-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0a9504c1194f13ec2aa2758b600ba23598c93c3e/-1:-1",
+            "targetVariableName": "Green/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8839008808135986,
+            0.9478665590286255,
+            0.7836881279945374
+          ],
+          "alpha": 1,
+          "hex": "#E1F2C8"
+        },
+        "$description": "Bg/Positive/Secondary Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15818",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-positive-secondary-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:781250657fdc3b2819bd4b29132f0520f25a3fd8/-1:-1",
+            "targetVariableName": "Green/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Warning": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.7254902124404907,
+            0.1921568661928177
+          ],
+          "alpha": 1,
+          "hex": "#E8B931"
+        },
+        "$description": "Bg/Warning/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15741",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-warning-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b5437020de130878f008cbd22d43f213afae5e07/-1:-1",
+            "targetVariableName": "Yellow/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8999999761581421,
+            0.6284915804862976,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#E5A000"
+        },
+        "$description": "Bg/Warning/Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15743",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-warning-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f74b4bea8fa2dc9fb446b1f3ed77b5e7dae49da4/-1:-1",
+            "targetVariableName": "Yellow/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9843137264251709,
+            0.9215686321258545
+          ],
+          "alpha": 1,
+          "hex": "#FFFBEB"
+        },
+        "$description": "Bg/Warning/Secondary",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15742",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-warning-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d9d4f75f97b59ca662cfcbda38c3e8d30f4d6444/-1:-1",
+            "targetVariableName": "Yellow/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9450980424880981,
+            0.7607843279838562
+          ],
+          "alpha": 1,
+          "hex": "#FFF1C2"
+        },
+        "$description": "Bg/Warning/Secondary Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15819",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-warning-secondary-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:bfb6702564b18ce90e63e2fff9aa5c9342964a20/-1:-1",
+            "targetVariableName": "Yellow/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Danger": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9252062439918518,
+            0.13374605774879456,
+            0.12033144384622574
+          ],
+          "alpha": 1,
+          "hex": "#EC221F"
+        },
+        "$description": "Bg/Danger/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15744",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-danger-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:8e5f53a1fa31ab92fc1b683ce4bf37f03fa57530/-1:-1",
+            "targetVariableName": "Red/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7519999742507935,
+            0.05973333120346069,
+            0.04800000041723251
+          ],
+          "alpha": 1,
+          "hex": "#C00F0C"
+        },
+        "$description": "Bg/Danger/Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15746",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-danger-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d7bc31e7b96ff54043db6ba4678809a2adb547ed/-1:-1",
+            "targetVariableName": "Red/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9572190642356873,
+            0.9572190642356873
+          ],
+          "alpha": 1,
+          "hex": "#FFF4F4"
+        },
+        "$description": "Bg/Danger/Secondary",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15745",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:6ed5fb1990c4ba0ae1cb004fe009d0d4bc0f8936/-1:-1",
+            "targetVariableName": "Red/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9923224449157715,
+            0.8270874619483948,
+            0.8151858448982239
+          ],
+          "alpha": 1,
+          "hex": "#FDD3D0"
+        },
+        "$description": "Bg/Danger/Secondary Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15820",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-danger-secondary-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3484332db54243e458dc47a9701266f1261f66ab/-1:-1",
+            "targetVariableName": "Red/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Disabled": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9656137228012085,
+            0.9613437652587891,
+            0.9605905413627625
+          ],
+          "alpha": 1,
+          "hex": "#F6F5F5"
+        },
+        "$description": "Bg/Disabled/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15747",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-disabled-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:83997e624236d5339605d0428f9adf341da44665/-1:-1",
+            "targetVariableName": "Gray/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Neutral": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Bg/Neutral/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15838",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-neutral-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9803654551506042,
+            0.9738206267356873
+          ],
+          "alpha": 1,
+          "hex": "#FFFAF8"
+        },
+        "$description": "Bg/Neutral/Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15839",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-neutral-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c08158ff8f2fd55eba471ad300ac36cd390352a7/-1:-1",
+            "targetVariableName": "Stone/100",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3069598972797394,
+            0.3010040521621704,
+            0.2994599938392639
+          ],
+          "alpha": 1,
+          "hex": "#4E4D4C"
+        },
+        "$description": "Bg/Neutral/Secondary",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15840",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:18436c8310e884fb1e6b8ac15a3447781d1c0b0a/-1:-1",
+            "targetVariableName": "Gray/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.249267578125,
+            0.2434205412864685,
+            0.24197885394096375
+          ],
+          "alpha": 1,
+          "hex": "#403E3E"
+        },
+        "$description": "Bg/Neutral/Secondary Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15841",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-neutral-secondary-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ecbf7a7a1246cc88b3e7e4eed15348eab5972a4/-1:-1",
+            "targetVariableName": "Gray/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Utilities": {
+      "Overlay": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0470588244497776,
+            0.0470588244497776,
+            0.05098039284348488
+          ],
+          "alpha": 0.4000000059604645,
+          "hex": "#0C0C0D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:1000:50327",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:037e0aa195cbad188902c2b9e74e4f092e33780c/-1:-1",
+            "targetVariableName": "Black/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    }
+  },
+  "Text": {
+    "Default": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.17033979296684265,
+            0.19456130266189575,
+            0.18379630148410797
+          ],
+          "alpha": 1,
+          "hex": "#2B322F"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15748",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:38dd7e6fd9a2b85724659f76ffc59ed21f57a8a4/-1:-1",
+            "targetVariableName": "Teal/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.25882354378700256,
+            0.2980392277240753,
+            0.2823529541492462
+          ],
+          "alpha": 1,
+          "hex": "#424C48"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15749",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-default-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:112006514253f0085c365385435430556fa3bcfd/-1:-1",
+            "targetVariableName": "Teal/600 (VID)",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4983285665512085,
+            0.4738323390483856,
+            0.46893310546875
+          ],
+          "alpha": 1,
+          "hex": "#7F7978"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15750",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-default-tertiary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:89d2e26da65f8bd36bd296a653f48d4604b60bf6/-1:-1",
+            "targetVariableName": "Stone/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Brand": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8672813773155212,
+            0.20491012930870056,
+            0.028747590258717537
+          ],
+          "alpha": 1,
+          "hex": "#DD3407"
+        },
+        "$description": "Bg/Default/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20517",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d5110ee501c75e2eb827bf06460dbe69f026a7e6/-1:-1",
+            "targetVariableName": "Orange/600 (AA)",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Secondary & Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.686274528503418,
+            0.16470588743686676,
+            0.027450980618596077
+          ],
+          "alpha": 1,
+          "hex": "#AF2A07"
+        },
+        "$description": "Bg/Default/Default Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20516",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:86cd11bb9bbeaf7ecd7bbf3b220c6ca0a60c8b38/-1:-1",
+            "targetVariableName": "Orange/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Brand": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:966:24182",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-on-positive)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Positive": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.16470281779766083,
+            0.27959734201431274,
+            0.008028551936149597
+          ],
+          "alpha": 1,
+          "hex": "#2A4702"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15756",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:efec97949d78c5b76ea16d5729673e940155fd71/-1:-1",
+            "targetVariableName": "Green/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2628437578678131,
+            0.3949819803237915,
+            0.08540090918540955
+          ],
+          "alpha": 1,
+          "hex": "#436516"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15757",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:2eff8dbb8284d80a0ca6a474394f773d4189e483/-1:-1",
+            "targetVariableName": "Green/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Positive": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15759",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-on-positive)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Positive Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.16470281779766083,
+            0.27959734201431274,
+            0.008028551936149597
+          ],
+          "alpha": 1,
+          "hex": "#2A4702"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15760",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-on-positive-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:efec97949d78c5b76ea16d5729673e940155fd71/-1:-1",
+            "targetVariableName": "Green/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Positive Secondary Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0470588244497776,
+            0.0470588244497776,
+            0.05098039284348488
+          ],
+          "alpha": 0.699999988079071,
+          "hex": "#0C0C0D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:993:31828",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:53a334ba9a84210d4cf1dbe7422e5d43c7d16ecb/-1:-1",
+            "targetVariableName": "Black/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Warning": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3234952688217163,
+            0.14441744983196259,
+            0.016504719853401184
+          ],
+          "alpha": 1,
+          "hex": "#522504"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15761",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5e2ded3798336865d9d27b88d2e3021b7cc4120d/-1:-1",
+            "targetVariableName": "Yellow/900",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5937890410423279,
+            0.3191601634025574,
+            0.0062109376303851604
+          ],
+          "alpha": 1,
+          "hex": "#975102"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15762",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:46ab590ef593d24363f1eb32d09bae60570d7274/-1:-1",
+            "targetVariableName": "Yellow/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Warning": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15764",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-on-warning)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Warning Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3234952688217163,
+            0.14441744983196259,
+            0.016504719853401184
+          ],
+          "alpha": 1,
+          "hex": "#522504"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15765",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-on-warning-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5e2ded3798336865d9d27b88d2e3021b7cc4120d/-1:-1",
+            "targetVariableName": "Yellow/900",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Warning Secondary Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0470588244497776,
+            0.0470588244497776,
+            0.05098039284348488
+          ],
+          "alpha": 0.699999988079071,
+          "hex": "#0C0C0D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:966:26091",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:53a334ba9a84210d4cf1dbe7422e5d43c7d16ecb/-1:-1",
+            "targetVariableName": "Black/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Danger": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5640000104904175,
+            0.04480000212788582,
+            0.036000002175569534
+          ],
+          "alpha": 1,
+          "hex": "#900B09"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15766",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1ec93e83ee750fb4f089a0bf9e0d89e5038a913/-1:-1",
+            "targetVariableName": "Red/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7519999742507935,
+            0.05973333120346069,
+            0.04800000041723251
+          ],
+          "alpha": 1,
+          "hex": "#C00F0C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15767",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d7bc31e7b96ff54043db6ba4678809a2adb547ed/-1:-1",
+            "targetVariableName": "Red/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Danger": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15769",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Danger Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5640000104904175,
+            0.04480000212788582,
+            0.036000002175569534
+          ],
+          "alpha": 1,
+          "hex": "#900B09"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15770",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1ec93e83ee750fb4f089a0bf9e0d89e5038a913/-1:-1",
+            "targetVariableName": "Red/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Danger Secondary Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0470588244497776,
+            0.0470588244497776,
+            0.05098039284348488
+          ],
+          "alpha": 0.699999988079071,
+          "hex": "#0C0C0D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:966:26087",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:53a334ba9a84210d4cf1dbe7422e5d43c7d16ecb/-1:-1",
+            "targetVariableName": "Black/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Disabled": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7588829398155212,
+            0.7431937456130981,
+            0.740341305732727
+          ],
+          "alpha": 1,
+          "hex": "#C2BEBD"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15771",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-disabled-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c34f23d575d0f654c1d80d05d2aec4a6081fed7b/-1:-1",
+            "targetVariableName": "Gray/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Disabled": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7588829398155212,
+            0.7431937456130981,
+            0.740341305732727
+          ],
+          "alpha": 1,
+          "hex": "#C2BEBD"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15772",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-disabled-on-disabled)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c34f23d575d0f654c1d80d05d2aec4a6081fed7b/-1:-1",
+            "targetVariableName": "Gray/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Disabled AA": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3781362771987915,
+            0.36057546734809875,
+            0.35764867067337036
+          ],
+          "alpha": 1,
+          "hex": "#605C5B"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20631",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-disabled-on-disabled)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b7865a498f70426041b13cc456c3c91d1a05e29e/-1:-1",
+            "targetVariableName": "Stone/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Neutral": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.249267578125,
+            0.2434205412864685,
+            0.24197885394096375
+          ],
+          "alpha": 1,
+          "hex": "#403E3E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15844",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ecbf7a7a1246cc88b3e7e4eed15348eab5972a4/-1:-1",
+            "targetVariableName": "Gray/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3069598972797394,
+            0.3010040521621704,
+            0.2994599938392639
+          ],
+          "alpha": 1,
+          "hex": "#4E4D4C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15845",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:18436c8310e884fb1e6b8ac15a3447781d1c0b0a/-1:-1",
+            "targetVariableName": "Gray/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5713829398155212,
+            0.5502913594245911,
+            0.549181342124939
+          ],
+          "alpha": 1,
+          "hex": "#928C8C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15846",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-tertiary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:99027276c823f3d7bb431660617fa7c54178c99d/-1:-1",
+            "targetVariableName": "Gray/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Neutral Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15848",
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-on-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    }
+  },
+  "Border": {
+    "Default": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8870567679405212,
+            0.8215269446372986,
+            0.8051446676254272
+          ],
+          "alpha": 1,
+          "hex": "#E2D1CD"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15798",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4966666e4f4a960854df2681834f89f26c86b16d/-1:-1",
+            "targetVariableName": "Stone/300",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Default Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9242225289344788,
+            0.6336314678192139,
+            0.556637167930603
+          ],
+          "alpha": 1,
+          "hex": "#ECA28E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:966:24423",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:468b3cc729664eec71b42078530af271d3d2363c/-1:-1",
+            "targetVariableName": "Orange/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9242225289344788,
+            0.6336314678192139,
+            0.556637167930603
+          ],
+          "alpha": 1,
+          "hex": "#ECA28E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15799",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-default-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:468b3cc729664eec71b42078530af271d3d2363c/-1:-1",
+            "targetVariableName": "Orange/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Brand": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9725490212440491,
+            0.34117648005485535,
+            0.16470588743686676
+          ],
+          "alpha": 1,
+          "hex": "#F8572A"
+        },
+        "$description": "Bg/Default/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20530",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1883924ca9989bf2c2625569623d8647cf4d4d32/-1:-1",
+            "targetVariableName": "Orange/500 (VID) (A)",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Default Hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.686274528503418,
+            0.16470588743686676,
+            0.027450980618596077
+          ],
+          "alpha": 1,
+          "hex": "#AF2A07"
+        },
+        "$description": "Bg/Default/Default Hover",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:924:20529",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default-hover)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:86cd11bb9bbeaf7ecd7bbf3b220c6ca0a60c8b38/-1:-1",
+            "targetVariableName": "Orange/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Positive": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3834567666053772,
+            0.5392127633094788,
+            0.18139493465423584
+          ],
+          "alpha": 1,
+          "hex": "#62892E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15802",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-positive-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b1b225cc9aa2852a354980825202b3501c46d6ea/-1:-1",
+            "targetVariableName": "Green/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8839008808135986,
+            0.9478665590286255,
+            0.7836881279945374
+          ],
+          "alpha": 1,
+          "hex": "#E1F2C8"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15803",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-positive-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:781250657fdc3b2819bd4b29132f0520f25a3fd8/-1:-1",
+            "targetVariableName": "Green/200",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Warning": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4085293114185333,
+            0.17691177129745483,
+            0.011470702476799488
+          ],
+          "alpha": 1,
+          "hex": "#682D03"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15804",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-warning-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ebd50ce3dc7130fd9ebb2dc92a5721fa7d4a561a/-1:-1",
+            "targetVariableName": "Yellow/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7509514689445496,
+            0.4170951545238495,
+            0.009048502892255783
+          ],
+          "alpha": 1,
+          "hex": "#BF6A02"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15805",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-warning-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0b94babc877b875ad3033fd5b41f623c4e5888f2/-1:-1",
+            "targetVariableName": "Yellow/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Danger": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7519999742507935,
+            0.05973333120346069,
+            0.04800000041723251
+          ],
+          "alpha": 1,
+          "hex": "#C00F0C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15806",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-danger-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d7bc31e7b96ff54043db6ba4678809a2adb547ed/-1:-1",
+            "targetVariableName": "Red/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9557644128799438,
+            0.46490445733070374,
+            0.4153210520744324
+          ],
+          "alpha": 1,
+          "hex": "#F4776A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15807",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0eb8d6183d4d70d1aa8d5cc6232e0f95e4b820f1/-1:-1",
+            "targetVariableName": "Red/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Disabled": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9271522164344788,
+            0.9082741737365723,
+            0.9044992327690125
+          ],
+          "alpha": 1,
+          "hex": "#ECE8E7"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15808",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-disabled-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f3ad77b1176f378e787476e81c7539894bc5d49b/-1:-1",
+            "targetVariableName": "Gray/300",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Neutral": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9271522164344788,
+            0.9082741737365723,
+            0.9044992327690125
+          ],
+          "alpha": 1,
+          "hex": "#ECE8E7"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15856",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-neutral-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:f3ad77b1176f378e787476e81c7539894bc5d49b/-1:-1",
+            "targetVariableName": "Gray/300",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5713829398155212,
+            0.5502913594245911,
+            0.549181342124939
+          ],
+          "alpha": 1,
+          "hex": "#928C8C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:922:15857",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:99027276c823f3d7bb431660617fa7c54178c99d/-1:-1",
+            "targetVariableName": "Gray/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.17033979296684265,
+            0.19456130266189575,
+            0.18379630148410797
+          ],
+          "alpha": 1,
+          "hex": "#2B322F"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:993:35763",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-border-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:38dd7e6fd9a2b85724659f76ffc59ed21f57a8a4/-1:-1",
+            "targetVariableName": "Teal/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    }
+  },
+  "Icon": {
+    "Default": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.17033979296684265,
+            0.19456130266189575,
+            0.18379630148410797
+          ],
+          "alpha": 1,
+          "hex": "#2B322F"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20702",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:38dd7e6fd9a2b85724659f76ffc59ed21f57a8a4/-1:-1",
+            "targetVariableName": "Teal/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3781362771987915,
+            0.36057546734809875,
+            0.35764867067337036
+          ],
+          "alpha": 1,
+          "hex": "#605C5B"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20703",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-default-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b7865a498f70426041b13cc456c3c91d1a05e29e/-1:-1",
+            "targetVariableName": "Stone/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4983285665512085,
+            0.4738323390483856,
+            0.46893310546875
+          ],
+          "alpha": 1,
+          "hex": "#7F7978"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20704",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-default-tertiary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:89d2e26da65f8bd36bd296a653f48d4604b60bf6/-1:-1",
+            "targetVariableName": "Stone/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Brand": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8672813773155212,
+            0.20491012930870056,
+            0.028747590258717537
+          ],
+          "alpha": 1,
+          "hex": "#DD3407"
+        },
+        "$description": "Bg/Default/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20705",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d5110ee501c75e2eb827bf06460dbe69f026a7e6/-1:-1",
+            "targetVariableName": "Orange/600 (AA)",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Brand": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Bg/Default/Default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:966:39486",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-background-default-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Positive": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.09593404829502106,
+            0.17863582074642181,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#182E00"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20707",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:92938bf4aaa36540318b80e7fd0c7c25e08133a5/-1:-1",
+            "targetVariableName": "Green/900",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.16470281779766083,
+            0.27959734201431274,
+            0.008028551936149597
+          ],
+          "alpha": 1,
+          "hex": "#2A4702"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20708",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:efec97949d78c5b76ea16d5729673e940155fd71/-1:-1",
+            "targetVariableName": "Green/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Positive": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20709",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-on-positive)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Positive Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.09593404829502106,
+            0.17863582074642181,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#182E00"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20710",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-positive-on-positive-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:92938bf4aaa36540318b80e7fd0c7c25e08133a5/-1:-1",
+            "targetVariableName": "Green/900",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Warning": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4085293114185333,
+            0.17691177129745483,
+            0.011470702476799488
+          ],
+          "alpha": 1,
+          "hex": "#682D03"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20711",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ebd50ce3dc7130fd9ebb2dc92a5721fa7d4a561a/-1:-1",
+            "targetVariableName": "Yellow/800",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7509514689445496,
+            0.4170951545238495,
+            0.009048502892255783
+          ],
+          "alpha": 1,
+          "hex": "#BF6A02"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20712",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:0b94babc877b875ad3033fd5b41f623c4e5888f2/-1:-1",
+            "targetVariableName": "Yellow/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Warning": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20713",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-on-warning)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Warning Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3234952688217163,
+            0.14441744983196259,
+            0.016504719853401184
+          ],
+          "alpha": 1,
+          "hex": "#522504"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20714",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-warning-on-warning-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:5e2ded3798336865d9d27b88d2e3021b7cc4120d/-1:-1",
+            "targetVariableName": "Yellow/900",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Danger": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5640000104904175,
+            0.04480000212788582,
+            0.036000002175569534
+          ],
+          "alpha": 1,
+          "hex": "#900B09"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20715",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1ec93e83ee750fb4f089a0bf9e0d89e5038a913/-1:-1",
+            "targetVariableName": "Red/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7519999742507935,
+            0.05973333120346069,
+            0.04800000041723251
+          ],
+          "alpha": 1,
+          "hex": "#C00F0C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20716",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d7bc31e7b96ff54043db6ba4678809a2adb547ed/-1:-1",
+            "targetVariableName": "Red/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Danger": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20717",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Danger Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5640000104904175,
+            0.04480000212788582,
+            0.036000002175569534
+          ],
+          "alpha": 1,
+          "hex": "#900B09"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20718",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-danger-on-danger-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:d1ec93e83ee750fb4f089a0bf9e0d89e5038a913/-1:-1",
+            "targetVariableName": "Red/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Disabled": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7588829398155212,
+            0.7431937456130981,
+            0.740341305732727
+          ],
+          "alpha": 1,
+          "hex": "#C2BEBD"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20719",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-disabled-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c34f23d575d0f654c1d80d05d2aec4a6081fed7b/-1:-1",
+            "targetVariableName": "Gray/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Disabled": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7588829398155212,
+            0.7431937456130981,
+            0.740341305732727
+          ],
+          "alpha": 1,
+          "hex": "#C2BEBD"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20720",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-disabled-on-disabled)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c34f23d575d0f654c1d80d05d2aec4a6081fed7b/-1:-1",
+            "targetVariableName": "Gray/400",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Disabled AA": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3781362771987915,
+            0.36057546734809875,
+            0.35764867067337036
+          ],
+          "alpha": 1,
+          "hex": "#605C5B"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20721",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-disabled-on-disabled)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:b7865a498f70426041b13cc456c3c91d1a05e29e/-1:-1",
+            "targetVariableName": "Stone/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    },
+    "Neutral": {
+      "Default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.249267578125,
+            0.2434205412864685,
+            0.24197885394096375
+          ],
+          "alpha": 1,
+          "hex": "#403E3E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20722",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-default)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:4ecbf7a7a1246cc88b3e7e4eed15348eab5972a4/-1:-1",
+            "targetVariableName": "Gray/700",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3069598972797394,
+            0.3010040521621704,
+            0.2994599938392639
+          ],
+          "alpha": 1,
+          "hex": "#4E4D4C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20723",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:18436c8310e884fb1e6b8ac15a3447781d1c0b0a/-1:-1",
+            "targetVariableName": "Gray/600",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "Tertiary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5713829398155212,
+            0.5502913594245911,
+            0.549181342124939
+          ],
+          "alpha": 1,
+          "hex": "#928C8C"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20724",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-tertiary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:99027276c823f3d7bb431660617fa7c54178c99d/-1:-1",
+            "targetVariableName": "Gray/500",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      },
+      "On Neutral Secondary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:933:20725",
+          "com.figma.scopes": [
+            "SHAPE_FILL",
+            "STROKE"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--sds-color-text-neutral-on-neutral-secondary)"
+          },
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:dfed8291bd5df17f5860ed515609874127f24837/-1:-1",
+            "targetVariableName": "White/1000",
+            "targetVariableSetId": "VariableCollectionId:89ae2cd4f1f724ad455747412afe8656c6a8d35b/-1:-1",
+            "targetVariableSetName": "Color Primitives"
+          },
+          "com.figma.isOverride": true
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "SDS Light"
+  }
+}

@@ -1,0 +1,27 @@
+.info-card {
+  background: var(--color-background-default-default);
+  border: var(--border-width-subtle) solid var(--color-border-default-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-low);
+  padding: var(--spacing-lg);
+}
+
+.info-card__eyebrow {
+  margin: 0 0 var(--spacing-xs);
+  font-size: var(--typography-body-sm-font-size);
+  font-weight: var(--typography-font-weight-semibold);
+  line-height: var(--typography-body-sm-line-height);
+  color: var(--color-text-default-secondary);
+}
+
+.info-card__title {
+  margin: 0 0 var(--spacing-sm);
+  font-size: var(--typography-heading-md-font-size);
+  line-height: var(--typography-heading-md-line-height);
+  letter-spacing: var(--typography-heading-md-letter-spacing);
+}
+
+.info-card__content {
+  color: var(--color-text-default-default);
+  line-height: var(--typography-body-md-line-height);
+}
